@@ -1,0 +1,161 @@
+<resources>
+    <string name="app_name">らじすな</string>
+    <string name="playlist_title">ダウンロード一覧</string>
+    <string name="timetable_title">番組一覧</string>
+    <string name="settings_title">設定</string>
+
+    <string name="dummy">---</string>
+    <string name="audio_path">Audio</string>
+
+    <!-- アプリケーションでのメッセージ類 -->
+
+    <string name="REVIEW">レビューする</string>
+    <string name="REQUEST">アプリに要望する</string>
+    <string name="CANCEL">キャンセル</string>
+    <string name="CLOSE">閉じる</string>
+    <string name="DONE">完了</string>
+    <string name="DELETE">削除</string>
+    <string name="UPDATE">更新</string>
+    <string name="WARNING">注意</string>
+    <string name="NOTICE">確認</string>
+    <string name="YES">はい</string>
+    <string name="NO">いいえ</string>
+    <string name="ENTER">設定</string>
+    <string name="RETRY">再処理</string>
+    <string name="NEXT">次へ</string>
+    <string name="BACK">前へ</string>
+    <string name="loading">LOADING…</string>
+    <string name="SIGN_IN">radiko…</string>
+    <string name="LOGIN">ログイン</string>
+    <string name="DOWNLOAD">ダウンロード</string>
+    <string name="SEARCH">検索中…</string>
+    <string name="UNKNOWN">不明</string>
+    <string name="AD_WATCH">広告を視聴</string>
+    <string name="RE_LOGIN">再処理</string>
+    <string name="COPY">コピー</string>
+    <string name="SEARCH_HINT">番組検索</string>
+    <string name="ALL_DELETE">キャンセル</string>
+    <string name="BOOKING_ADD">カード追加</string>
+    <string name="MS_COPY">メディアストアへコピー</string>
+    <string name="MAINTENANCE">カード編集</string>
+
+    <string name="first_msg">保存した音声の個人的な聴取の範囲を超えた利用は著作権法で禁止されています。\n保存したデータを配布・再アップロードすることは著作権法違反になります。</string>
+    <string name="never_show">次回から表示しない</string>
+    <string name="confirmed">確認しました</string>
+    <string name="is_offline">オフラインのためアプリを利用できません。</string>
+    <string name="recheck_online">オンライン再チェック</string>
+    <string name="can_not_check_online">通信状態を確認できません、アプリを再起動してみて下さい</string>
+    <string name="main_add_info">タップして番組カードを追加\n▼</string>
+    <string name="radiko_login">番組ダウンロードでradikoアカウントを使わない場合は入力不要です。どちらも空白のままダウンロードをタップして下さい。</string>
+    <string name="mail_address">メールアドレス</string>
+    <string name="password">パスワード</string>
+    <string name="number_of_downloads">ダウンロードクーポン:</string>
+    <string name="get_x3"></string>
+    <string name="not_yet_login">LOGIN: unknown</string>
+    <string name="download_coupon_0">ダウンロードクーポンが無くなりました。\n翌日にクーポンが加算されますが、ドネーションによりライセンスを取得して毎日最大数までクーポンを増やすこともできます。</string>
+    <string name="login_err_msg">ダウンロードを開始できませんでした。しばらく待って再処理してみて下さい。</string>
+    <string name="delete_suffix">削除しますか？</string>
+    <string name="delete_confirmed">次回から削除確認しない</string>
+    <string name="copy_suffix">♪音声「らじすな」にコピーしますか？</string>
+    <string name="copy_confirmed">次回からコピー確認しない</string>
+    <string name="selected_program">現在選択中の番組数:</string>
+    <string name="exist_selected_data">選択済の番組がありますがキャンセルしますか？</string>
+    <string name="need_gps_permission">このアプリを使用するには、位置情報の許可が必要です。設定から許可をしてください。</string>
+    <string name="cache_clear">アプリのキャッシュデータを削除しますか？</string>
+    <string name="login_psw_clear">radikoのログイン情報を削除しますか？</string>
+    <string name="page_load_ERR">番組情報をアプリから開けません。ブラウザで開きますか？ </string>
+    <string name="main_mt_info">番組バナーをドラッグしてカードを並び替えできます</string>
+    <string name="played_remove">再生済みの番組を全て削除しますか？ </string>
+
+    <string name="st_section1">基本設定</string>
+    <string name="st_row11_title">データキャッシュ</string>
+    <string name="st_row11_info">一時的に保存したデータを削除します。</string>
+    <string name="st_row11_btn">削除…</string>
+    <string name="st_row12_title">ログイン情報</string>
+    <string name="st_row12_info">ログイン情報をクリアします。</string>
+    <string name="st_row12_btn">クリア…</string>
+    <string name="st_row13_title">起動時にダウンロード一覧</string>
+    <string name="st_row13_info">初期画面をダウンロード一覧にします。</string>
+    <string name="st_row14_title">テーマの設定</string>
+    <string name="st_row14_btn1">システム</string>
+    <string name="st_row14_btn2">ライト</string>
+    <string name="st_row14_btn3">ダーク</string>
+    <string name="st_row15_title">番組の再生プレイヤー</string>
+    <string name="st_row15_btn1">らじすな</string>
+    <string name="st_row15_btn2">外部のアプリ</string>
+    <string name="st_row16_title">らじすなで再生時の通知スタイル</string>
+    <string name="st_row16_btn1">メディアプレイヤー</string>
+    <string name="st_row16_btn2">通常通知</string>
+    <string name="st_row16_info">変更後にアプリを再起動すると適用となります。</string>
+
+    <string name="st_section2">アプリケーションについて</string>
+    <string name="author">© jjworkshop</string>
+    <string name="st_row20_title">カードのバックアップと復元…</string>
+    <string name="st_row21_title">ライセンスキー設定…</string>
+    <string name="st_row22_title">使い方の説明…</string>
+    <string name="st_row23_title">アプリのニュース…</string>
+    <string name="st_row23_title_new">☆アプリの最新ニュースがあります…</string>
+    <string name="st_row23_title_mark">＜</string>
+    <string name="st_row24_title">アプリのバージョン</string>
+
+    <string name="dn_title">ドネーション</string>
+    <string name="dn_content">いつも「らじすな」をご利用いただきありがとうございます。\nこのアプリを、より良いものにしていくために、皆様からのご寄付をいただけると大変助かります。いただいたご寄付は、今後の開発やバージョンアップに大切に活用させていただきます。\nご検討いただけますと幸いです。</string>
+    <string name="dn_mail_title">ドネーション依頼メール</string>
+    <string name="dn_mail_content">寄付のご協力をお願いするメールを作成いたします。\n寄付額は500円でPayPayによる送金となります。\n送金確認後にライセンスキーをメールにて送付致しますので返信可能なメールアドレスで送信して下さい。</string>
+    <string name="email_hint">登録用メールアドレス</string>
+    <string name="DONATE">寄付をする…</string>
+    <string name="ATODE">後で</string>
+    <string name="SEND">メール作成…</string>
+    <string name="dnl_title">ライセンスキー設定</string>
+    <string name="dnl_content">ドネーション完了通知メールのライセンスキーをコピー＆ペーストして下さい。</string>
+
+    <string name="SORT_PTN">番組の並び順を変更</string>
+    <string name="sort_ptn_1">時間昇順</string>
+    <string name="sort_ptn_2">時間降順</string>
+    <string name="sort_ptn_3">タイトル別 + 時間昇順</string>
+    <string name="sort_ptn_4">タイトル別 + 時間降順</string>
+    <string name="sort_ptn_5">放送局別 + 時間昇順</string>
+    <string name="sort_ptn_6">放送局別 + 時間降順</string>
+
+    <string name="WEEK_PTN">検索対象とする曜日</string>
+    <string name="week">曜日</string>
+    <string name="week_all">全ての</string>
+    <string name="week_1">日</string>
+    <string name="week_2">月</string>
+    <string name="week_3">火</string>
+    <string name="week_4">水</string>
+    <string name="week_5">木</string>
+    <string name="week_6">金</string>
+    <string name="week_7">土</string>
+
+    <string name="backup_restore_info">カードデータの保存と復元を処理します。\nデータを保存しておくと機種変更等でアプリを再インストールした場合にカード情報を復元できます。</string>
+    <string name="card_backup">カードデータを保存する…</string>
+    <string name="card_saved">カードデータを保存しました</string>
+    <string name="card_restore">バックアップから復元する…</string>
+    <string name="card_restored">カードデータ%d件を復元しました。\n（エラー%d件）</string>
+    <string name="card_restored_err">カードデータを復元できません。\n正しいバックアップファイルを選択して下さい。</string>
+
+    <string name="toast_login_err2">ログインできませんでした</string>
+    <string name="toast_download_err">ダウンロードに失敗しました</string>
+    <string name="toast_max_dl_over">ダウンロード予約がクーポン数に達しました</string>
+    <string name="toast_not_allow_gps">デバイス設定で位置情報の取得を許可して下さい</string>
+    <string name="toast_download_all_cancel">処理中のダウンロードをキャンセルしました</string>
+    <string name="toast_admob_failed">現在、広告を表示できません</string>
+    <string name="toast_no_station">現在位置での放送局データがありません</string>
+    <string name="toast_media_copied">ファイルがメディアストアにコピーされました</string>
+    <string name="toast_media_copy_err">ファイルのコピーに失敗しました</string>
+    <string name="toast_already_bk_err">既に登録している番組です</string>
+    <string name="toast_after_reload">ダウンロード終了後にカード情報を更新します</string>
+    <string name="toast_app_uuid">アプリ固有のIDをコピーしました</string>
+    <string name="toast_not_pgm_info">番組の情報がありません</string>
+    <string name="toast_vpn_info">VPN接続ではエラーが出ます</string>
+    <string name="toast_is_playing">番組再生中は削除できません</string>
+    <string name="toast_license_key_ng">有効なライセンスキーではありません</string>
+
+    <string name="notification_title">番組ダウンロード</string>
+    <string name="notification_content">番組データをダウンロードしています</string>
+
+    <string name="ad_unit">your ad unit</string>
+    <string name="ad_test_unit">ca-app-pub-3940256099942544/5224354917</string>
+
+</resources>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_enabled="false" android:drawable="@color/colorTransparent" />
+    <item android:state_enabled="true">
+        <ripple
+            android:color="@color/colorRippleOn"><!-- 波紋の色 -->
+            <item android:id="@android:id/mask" android:drawable="@drawable/btn_mask"/><!-- 波紋を広げる範囲 -->
+            <item android:drawable="@color/colorTransparent" /><!-- ボタンの背景-->
+        </ripple>
+    </item>
+</selector>

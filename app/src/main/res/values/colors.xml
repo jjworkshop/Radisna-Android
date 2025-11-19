@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#ffffff</color>
+    <color name="colorPrimaryVariant">#ffffff</color>
+    <color name="colorAccent">#ff9500</color>
+    <color name="colorAccentBlue">#0a84ff</color>
+    <color name="colorDisable">#dcdbdb</color>
+    <color name="colorAccentTaped">#B14701</color>
+    <color name="colorAccentBlueTaped">#237297</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorLabel">#000000</color>
+    <color name="colorSystemBackground">#ffffff</color>
+    <color name="colorSystemGray2">#aeaeb2</color>
+    <color name="colorSystemGray6">#f2f2f7</color>
+    <color name="colorSystemMint">#00c7be</color>
+    <color name="colorSystemGreen">#30B551</color>
+    <color name="colorSystemRed">#ff3b40</color>
+
+    <!-- ナビゲーションバーペイン -->
+    <color name="colorTitleText">#ffffff</color>
+    <color name="colorTitleIcon">#ffffff</color>
+    <color name="colorTitleIconStar">#FFC107</color>
+    <color name="colorTitleIconHighlight">#7A81FF</color>
+    <color name="colorTitleIconDisable">#808080</color>
+
+    <!-- サブタイトルペイン（ローディング時等） -->
+    <color name="colorSubTitleText">#ffffff</color>
+    <color name="colorSubTitleBG">#80000000</color>
+
+    <!-- プログレスバー -->
+    <color name="colorProgress">#FF5B00</color>
+    <color name="colorProgress_circle">@color/colorProgress</color>
+    <color name="colorProgressBG">#ffffff</color>
+
+    <!-- アイコンタップ時のリップル -->
+    <color name="colorRippleDisable">#00ffffff</color>
+    <color name="colorRippleOn">#40ffffff</color>
+    <color name="colorRippleOff">#00ffffff</color>
+
+    <!-- Settings view -->
+    <color name="colorSettingsSubTitleBG">#60000000</color>
+    <color name="colorSettingsSubTitle">#ffffff</color>
+    <color name="colorSettingsInfoBoarder">#dcdbdb</color>
+    <color name="colorSettingsButtonRippleBG">#757575</color>
+
+    <!-- Button -->
+    <color name="colorButtonBG">#DEDEDE</color>
+    <color name="colorButtonDisableBG">#AAA9A9</color>
+    <color name="colorButtonDisableText">#AAA9A9</color>
+    <color name="colorButtonRippleBG">#FFFFFF</color>
+    <color name="colorButtonText">#000000</color>
+
+    <!-- セレクター Button -->
+    <color name="colorButtonSelectorBG">#60FFFFFF</color>
+    <color name="colorButtonSelectedBG">#FFFFFF</color>
+    <color name="colorButtonUnSelectedBG">@color/colorTransparent</color>
+    <color name="colorButtonSelectText">#303030</color>
+    <color name="colorButtonSelectRippleBG">#FFFFFF</color>
+
+    <!-- カードカラー -->
+    <color name="colorCard">#f0f0f0</color>
+    <color name="colorCardHead">#AAAAAA</color>
+    <color name="colorCardBusy">#30FFC107</color>
+    <color name="colorCardErr">#30ff3030</color>
+
+    <!-- 番組ボタン -->
+    <color name="stationBtnBG">#F0F0F0</color>
+    <color name="stationBtnOnBG">#CECCCC</color>
+
+    <!-- ダイアログ背景 -->
+    <color name="colorDialogBG">#FFFFFF</color>
+    <color name="colorDialogTitleBG">#757575</color>
+
+    <!-- Contentsでの共通部分 -->
+    <color name="colorNoDateIcon">#20ff0000</color>
+    <color name="colorTransparent">#00000000</color>
+    <color name="colorHalfTransparent">#B0000000</color>
+    <color name="colorHalfTransparentBG">#80ffffff</color>
+    <color name="colorHalfTransparentDis">#60000000</color>
+    <color name="colorContentsBG">#ffffff</color>
+    <color name="colorContentsAccentBG">#757575</color>
+    <color name="colorContentsText">#2B2A2A</color>
+    <color name="colorContentsLightText">#808080</color>
+    <color name="colorDisableText">#6F6F6F</color>
+    <color name="colorReverseText">#ffffff</color>
+    <color name="colorInfoText">#B1F672</color>
+    <color name="colorErrorText">#FF7E79</color>
+    <color name="colorRedText">#FF3500</color>
+    <color name="colorMagentaText">#9921AE</color>
+    <color name="colorBlueText">#0433FF</color>
+    <color name="colorGreenText">#67BF00</color>
+    <color name="colorDarkGreenText">#437C01</color>
+    <color name="colorOrangeText">#FF6C00</color>
+    <color name="colorWhiteText">#ffffff</color>
+    <color name="colorGrayText">#AEACAC</color>
+    <color name="colorBoarderFrame">#ffffff</color>
+
+</resources>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Activityのタイトルの高さ -->
+    <dimen name="content_title_height">48dp</dimen>
+    <!-- Activityのタイトルアイコンのサイズ -->
+    <dimen name="content_title_icon_size">36dp</dimen>
+
+    <!-- TOPの「＋」ボタン下部マージン -->
+    <dimen name="fab_margin">14dp</dimen>
+
+    <!-- 番組検索フレームの高さ -->
+    <dimen name="search_frame_height56">56dp</dimen>
+
+    <!-- フォントサイズ -->
+    <dimen name="textSizeLL" tools:ignore="SpUsage">24dp</dimen>
+    <dimen name="textSizeL" tools:ignore="SpUsage">19dp</dimen>
+    <dimen name="textSizeLM" tools:ignore="SpUsage">18dp</dimen>
+    <dimen name="textSizeM" tools:ignore="SpUsage">16dp</dimen>
+    <dimen name="textSizeMS" tools:ignore="SpUsage">14dp</dimen>
+    <dimen name="textSizeS" tools:ignore="SpUsage">12dp</dimen>
+    <dimen name="textSizeSS" tools:ignore="SpUsage">11dp</dimen>
+
+    <!-- 番組bannerサイズ -->
+    <dimen name="pgm_banner_width">160dp</dimen>
+    <dimen name="pgm_banner_height">100dp</dimen>
+    <dimen name="pgm_banner_width_s">128dp</dimen>
+    <dimen name="pgm_banner_height_s">80dp</dimen>
+    <dimen name="pgm_banner_width_m">200dp</dimen>
+    <dimen name="pgm_banner_height_m">125dp</dimen>
+    <dimen name="pgm_banner_width_ss">96dp</dimen>
+    <dimen name="pgm_banner_height_ss">60dp</dimen>
+
+</resources>

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@color/colorDialogBG"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical">
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/colorGreenText"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"/>
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/dbs_title"
+            style="@style/ToolBarTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/dbs_close_btn"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/dbs_banner"
+            android:layout_width="@dimen/pgm_banner_width_m"
+            android:layout_height="@dimen/pgm_banner_height_m"
+            android:layout_marginTop="8dp"
+            android:scaleType="centerCrop"
+            android:alpha="0.8"
+            app:layout_constraintTop_toBottomOf="@+id/dbs_title"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <TextView
+            android:id="@+id/dbs_page"
+            style="@style/ContentTextS"
+            android:textColor="@color/colorLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintEnd_toStartOf="@+id/dbs_banner"
+            app:layout_constraintTop_toTopOf="@+id/dbs_banner"/>
+
+        <TextView
+            android:id="@+id/dbs_station_name"
+            style="@style/ContentTextM"
+            android:textColor="@color/colorLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/dbs_banner"/>
+
+        <TextView
+            android:id="@+id/dbs_date_time"
+            style="@style/ContentTextM"
+            android:textColor="@color/colorLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/dbs_station_name"/>
+
+        <TextView
+            android:id="@+id/dbs_pfm"
+            style="@style/ContentTextM"
+            android:textColor="@color/colorLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/dbs_date_time"/>
+
+        <ImageButton
+            android:id="@+id/dbs_close_btn"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:scaleType="fitCenter"
+            android:tint="@color/colorLabel"
+            android:src="@drawable/ic_close"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription,UseAppTint" />
+
+        <ImageButton
+            android:id="@+id/dbs_back_btn"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginEnd="24dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:scaleType="fitCenter"
+            android:tint="@color/colorLabel"
+            android:src="@drawable/ic_back"
+            app:layout_constraintTop_toTopOf="@+id/dbs_banner"
+            app:layout_constraintBottom_toBottomOf="@+id/dbs_banner"
+            app:layout_constraintEnd_toStartOf="@+id/dbs_banner"
+            tools:ignore="ContentDescription,UseAppTint" />
+
+        <ImageButton
+            android:id="@+id/dbs_next_btn"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:layout_marginStart="24dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:scaleType="fitCenter"
+            android:tint="@color/colorLabel"
+            android:src="@drawable/ic_next"
+            app:layout_constraintTop_toTopOf="@+id/dbs_banner"
+            app:layout_constraintBottom_toBottomOf="@+id/dbs_banner"
+            app:layout_constraintStart_toEndOf="@+id/dbs_banner"
+            tools:ignore="ContentDescription,UseAppTint" />
+
+        <TextView
+            android:id="@+id/dbs_delete_btn"
+            style="@style/SettingButton"
+            android:layout_width="80dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginStart="24dp"
+            android:textColor="@color/colorRedText"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/dbs_pfm"
+            android:text="@string/DELETE" />
+
+        <TextView
+            android:id="@+id/dbs_update_btn"
+            style="@style/SettingButton"
+            android:layout_width="80dp"
+            android:layout_height="44dp"
+            android:layout_marginTop="12dp"
+            android:layout_marginEnd="24dp"
+            android:textColor="@color/colorButtonText"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/dbs_pfm"
+            android:text="@string/UPDATE" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+    <!-- loading -->
+    <include layout="@layout/loading" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

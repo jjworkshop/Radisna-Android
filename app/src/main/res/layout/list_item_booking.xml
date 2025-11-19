@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    android:id="@+id/bk_card"
+    xmlns:card_view="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    card_view:cardElevation="0dp"
+    card_view:cardCornerRadius="8dp"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/bk_bg"
+        android:background="@color/colorCard"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <ImageView
+            android:id="@+id/bk_banner"
+            android:layout_width="@dimen/pgm_banner_width"
+            android:layout_height="@dimen/pgm_banner_height"
+            android:scaleType="centerCrop"
+            android:alpha="0.8"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription" />
+
+        <View
+            android:id="@+id/bk_download_btn_bg"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:background="@drawable/btn_circle_bg"
+            app:layout_constraintStart_toStartOf="@+id/bk_download_btn"
+            app:layout_constraintEnd_toEndOf="@+id/bk_download_btn"
+            app:layout_constraintTop_toTopOf="@+id/bk_download_btn"
+            app:layout_constraintBottom_toBottomOf="@+id/bk_download_btn"/>
+
+        <ImageButton
+            android:id="@+id/bk_download_btn"
+            android:layout_width="36dp"
+            android:layout_height="36dp"
+            android:padding="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:scaleType="fitCenter"
+            android:tint="@color/white"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="4dp"
+            android:src="@drawable/ic_download"
+            app:layout_constraintStart_toStartOf="@+id/bk_banner"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription,UseAppTint" />
+
+        <ImageButton
+            android:id="@+id/bk_detail_btn"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="4dp"
+            android:padding="4dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:scaleType="fitCenter"
+            android:tint="@color/colorSystemMint"
+            android:src="@drawable/ic_detail"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:ignore="ContentDescription,UseAppTint" />
+
+        <TextView
+            android:id="@+id/bk_station_name"
+            style="@style/ContentTitle"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="4dp"
+            android:textColor="@color/colorLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@+id/bk_banner"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <TextView
+            android:id="@+id/bk_title"
+            style="@style/ContentTitle"
+            android:layout_marginStart="4dp"
+            android:textColor="@color/colorLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@+id/bk_banner"
+            app:layout_constraintEnd_toStartOf="@+id/bk_detail_btn"
+            app:layout_constraintTop_toBottomOf="@+id/bk_station_name"/>
+
+        <TextView
+            android:id="@+id/bk_date_time"
+            style="@style/ContentTextS"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:textColor="@color/colorLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@+id/bk_banner"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/bk_title"/>
+
+        <TextView
+            android:id="@+id/bk_pfm"
+            style="@style/ContentTextS"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:layout_marginBottom="4dp"
+            android:textColor="@color/colorLabel"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toEndOf="@+id/bk_banner"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintBottom_toBottomOf="parent"/>
+
+        <ProgressBar
+            android:id="@+id/bk_progressBar"
+            style="@android:style/Widget.DeviceDefault.Light.ProgressBar.Horizontal"
+            android:layout_width="0dp"
+            android:layout_height="8dp"
+            android:layout_marginBottom="6dp"
+            android:layout_marginStart="4dp"
+            android:layout_marginEnd="4dp"
+            android:progressDrawable="@drawable/progress_bar_background"
+            android:max="100"
+            android:progress="0"
+            app:layout_constraintStart_toStartOf="@+id/bk_banner"
+            app:layout_constraintEnd_toEndOf="@+id/bk_banner"
+            app:layout_constraintBottom_toBottomOf="@+id/bk_banner"/>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.cardview.widget.CardView>

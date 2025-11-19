@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:background="@color/colorDialogBG"
+    android:clipToPadding="false"
+    android:paddingBottom="24dp"
+    tools:showIn="@layout/activity_settings"
+    android:layout_marginTop="@dimen/content_title_height"><!-- my toolbar の高さ分下げる -->
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <TextView
+            android:id="@+id/st_section1"
+            style="@style/SettingSubTitleText"
+            android:text="@string/st_section1"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"/>
+
+        <!-- Section1-Contents -->
+        <include layout="@layout/activity_settings_contents_1" />
+
+        <TextView
+            android:id="@+id/st_section2"
+            style="@style/SettingSubTitleText"
+            android:text="@string/st_section2"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toBottomOf="@+id/st_contents_1"/>
+
+        <!-- Section2-Contents -->
+        <include layout="@layout/activity_settings_contents_2" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+
+</ScrollView>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 通常時 -->
+    <item android:state_focused="false" android:state_pressed="false" android:state_enabled="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/stationBtnBG"/>
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+    <!-- 押下時 -->
+    <item
+        android:state_pressed="true">
+        <ripple android:color="@color/white">
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/stationBtnBG"/>
+                    <corners android:radius="8dp"/>
+                </shape>
+            </item>
+        </ripple>
+    </item>
+
+</selector>

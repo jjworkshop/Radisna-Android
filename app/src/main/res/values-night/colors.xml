@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="colorPrimary">#000000</color>
+    <color name="colorPrimaryVariant">#000000</color>
+    <color name="colorAccent">#ff9f0a</color>
+    <color name="colorAccentBlue">#007aff</color>
+    <color name="colorDisable">#dcdbdb</color>
+    <color name="colorAccentTaped">#B14701</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="colorLabel">#ffffff</color>
+    <color name="colorSystemBackground">#000000</color>
+    <color name="colorSystemGray2">#636366</color>
+    <color name="colorSystemGray6">#1c1c1e</color>
+    <color name="colorSystemMint">#5DD0CB</color>
+    <color name="colorSystemGreen">#30d158</color>
+    <color name="colorSystemRed">#ff453a</color>
+
+    <!-- ナビゲーションバーペイン -->
+    <color name="colorTitleText">#ffffff</color>
+    <color name="colorTitleIcon">#ffffff</color>
+    <color name="colorTitleIconStar">#FFC107</color>
+    <color name="colorTitleIconHighlight">#325C9B</color>
+    <color name="colorTitleIconDisable">#808080</color>
+
+    <!-- サブタイトルペイン（ローディング時等） （same）-->
+    <color name="colorSubTitleText">#ffffff</color>
+    <color name="colorSubTitleBG">#80000000</color>
+
+    <!-- プログレスバー -->
+    <color name="colorProgress">#EA5001</color>
+    <color name="colorProgress_circle">@color/colorProgress</color>
+    <color name="colorProgressBG">#ffffff</color>
+
+    <!-- Settings view -->
+    <color name="colorSettingsSubTitleBG">#3D3D3D</color>
+    <color name="colorSettingsSubTitle">#c7c7c7</color>
+    <color name="colorSettingsInfoBoarder">#333333</color>
+    <color name="colorSettingsButtonRippleBG">#1E1E1E</color>
+
+    <!-- Button -->
+    <color name="colorButtonBG">#1E1E1E</color>
+    <color name="colorButtonDisableBG">#969696</color>
+    <color name="colorButtonDisableText">#969696</color>
+    <color name="colorButtonRippleBG">#000000</color>
+    <color name="colorButtonText">#FFFFFF</color>
+
+    <!-- セレクター Button -->
+    <color name="colorButtonSelectorBG">#60FFFFFF</color>
+    <color name="colorButtonSelectedBG">#222222</color>
+    <color name="colorButtonUnSelectedBG">@color/colorTransparent</color>
+    <color name="colorButtonSelectText">#FFFFFF</color>
+    <color name="colorButtonSelectRippleBG">#FFFFFF</color>
+
+    <!-- カードカラー -->
+    <color name="colorCard">#303030</color>
+    <color name="colorCardHead">#303030</color>
+    <color name="colorCardBusy">#10FFC107</color>
+    <color name="colorCardErr">#20ff3030</color>
+
+    <!-- 番組ボタン -->
+    <color name="stationBtnOnBG">#FFFFFF</color>
+    <color name="stationBtnBG">#BEBEBE</color>
+
+    <!-- ダイアログ背景 -->
+    <color name="colorDialogBG">#000000</color>
+    <color name="colorDialogTitleBG">#1e1e1e</color>
+
+    <!-- Contentsでの共通部分 -->
+    <color name="colorNoDateIcon">#60ffffff</color>
+    <color name="colorTransparent">#00000000</color>
+    <color name="colorHalfTransparent">#B0000000</color>
+    <color name="colorHalfTransparentBG">#80ffffff</color>
+    <color name="colorHalfTransparentDis">#30ffffff</color>
+    <color name="colorContentsBG">#000000</color>
+    <color name="colorContentsAccentBG">#1E1E1E</color>
+    <color name="colorContentsText">#EEEEEE</color>
+    <color name="colorContentsLightText">#FFFFFF</color>
+    <color name="colorDisableText">#6F6F6F</color>
+    <color name="colorReverseText">#202020</color>
+    <color name="colorInfoText">#B7FF62</color>
+    <color name="colorErrorText">#FF7E79</color>
+    <color name="colorRedText">#FF3500</color>
+    <color name="colorMagentaText">#9921AE</color>
+    <color name="colorBlueText">#03A9F4</color>
+    <color name="colorGreenText">#89FF00</color>
+    <color name="colorDarkGreenText">#5EAF00</color>
+    <color name="colorOrangeText">#FF6C00</color>
+    <color name="colorWhiteText">#ffffff</color>
+    <color name="colorGrayText">#6F6F6F</color>
+    <color name="colorBoarderFrame">#ffffff</color>
+
+</resources>

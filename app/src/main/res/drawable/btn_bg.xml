@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 通常時 -->
+    <item android:state_pressed="false" android:state_enabled="true">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/colorButtonBG"/>
+            <stroke android:width="1.5dp" android:color="@color/colorLabel" />
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+    <!-- 押下時 -->
+    <item
+        android:state_pressed="true">
+        <ripple android:color="@color/colorButtonRippleBG">
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="@color/colorButtonBG"/>
+                    <stroke android:width="1.5dp" android:color="@color/colorSystemGray2" />
+                    <corners android:radius="8dp"/>
+                </shape>
+            </item>
+        </ripple>
+    </item>
+    <!-- ディセーブル -->
+    <item android:state_pressed="false" android:state_enabled="false">
+        <shape android:shape="rectangle">
+            <solid android:color="@color/colorButtonDisableBG"/>
+            <corners android:radius="8dp"/>
+        </shape>
+    </item>
+</selector>

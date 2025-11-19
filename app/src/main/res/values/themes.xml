@@ -1,0 +1,200 @@
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.RadioSnap" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnPrimary">@color/colorAccent</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="colorSecondaryVariant">@color/colorPrimaryVariant</item>
+        <item name="colorOnSecondary">@color/colorSystemBackground</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/colorSystemGray6</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- MaterialDialog Customize -->
+    <style name="CustomMaterialDialog" parent="ThemeOverlay.MaterialComponents.MaterialAlertDialog">
+        <item name="textAppearanceButton">@style/CustomDialogButton</item>
+        <item name="buttonBarPositiveButtonStyle">@style/PositiveButtonStyle</item>
+        <item name="buttonBarNegativeButtonStyle">@style/NegativeButtonStyle</item>
+        <item name="buttonBarNeutralButtonStyle">@style/NeutralButtonStyle</item>
+    </style>
+    <style name="CustomDialogButton" parent="TextAppearance.MaterialComponents.Button">
+        <item name="textAllCaps">false</item>
+    </style>
+    <style name="PositiveButtonStyle" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/colorAccent</item>
+        <item name="backgroundTint">@color/colorTransparent</item>
+    </style>
+    <style name="NegativeButtonStyle" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/colorAccent</item>
+        <item name="backgroundTint">@color/colorTransparent</item>
+    </style>
+    <style name="NeutralButtonStyle" parent="Widget.MaterialComponents.Button.TextButton.Dialog">
+        <item name="android:textColor">@color/colorSystemMint</item>
+        <item name="backgroundTint">@color/colorTransparent</item>
+    </style>
+
+    <!-- View（RoundButton） in button image -->
+    <style name="RoundButtonIcon">
+        <item name="android:layout_width">@dimen/content_title_icon_size</item>
+        <item name="android:layout_height">@dimen/content_title_icon_size</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:padding">5dp</item>
+        <item name="android:tint">@color/colorTitleIcon</item>
+        <item name="android:background">@null</item>
+        <item name="android:layout_gravity">center_vertical|center_horizontal</item>
+    </style>
+
+    <!-- Toolbar image -->
+    <style name="playerIcon">
+        <item name="android:layout_width">44dp</item>
+        <item name="android:layout_height">44dp</item>
+        <item name="android:padding">2dp</item>
+        <item name="android:layout_marginStart">12dp</item>
+        <item name="android:layout_marginEnd">12dp</item>
+        <item name="android:tint">@color/colorLabel</item>
+        <item name="android:background">@drawable/ripple_ef</item>
+        <item name="android:layout_gravity">center_vertical|center_horizontal</item>
+    </style>
+
+    <!-- Toolbar image -->
+    <style name="ToolBarIcon">
+        <item name="android:layout_width">@dimen/content_title_icon_size</item>
+        <item name="android:layout_height">@dimen/content_title_icon_size</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:padding">5dp</item>
+        <item name="android:tint">@color/colorLabel</item>
+        <item name="android:background">@drawable/ripple_ef</item>
+        <item name="android:layout_gravity">center_vertical|center_horizontal</item>
+    </style>
+    <!-- Toolbar title text -->
+    <style name="ToolBarTitle">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_marginStart">8dp</item>
+        <item name="android:textColor">@color/colorLabel</item>
+        <item name="android:textSize">@dimen/textSizeL</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:lineSpacingMultiplier">0.85</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <!-- Toolbar spacer -->
+    <style name="ToolBarSpacer">
+        <item name="android:layout_width">8dp</item>
+        <item name="android:layout_height">2dp</item>
+    </style>
+
+
+    <!-- Accent button -->
+    <style name="AccentButton">
+        <item name="android:textSize">@dimen/textSizeM</item>
+        <item name="android:textColor">@drawable/btn_text_selector</item>
+        <item name="android:background">#00000000</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- edit text -->
+    <style name="EnterText">
+        <item name="android:textSize">@dimen/textSizeM</item>
+        <item name="android:padding">4dp</item>
+        <item name="android:ellipsize">end</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:maxLines">1</item>
+    </style>
+
+    <!-- Content title -->
+    <style name="ContentTitle">
+        <item name="android:textSize">@dimen/textSizeM</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <!-- Content text LM -->
+    <style name="ContentTextLM">
+        <item name="android:textSize">@dimen/textSizeLM</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <!-- Content text M -->
+    <style name="ContentTextM">
+        <item name="android:textSize">@dimen/textSizeM</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <!-- Content text S -->
+    <style name="ContentTextS">
+        <item name="android:textSize">@dimen/textSizeS</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <!-- Content text SS -->
+    <style name="ContentTextSS">
+        <item name="android:textSize">@dimen/textSizeSS</item>
+        <item name="android:singleLine">true</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+
+    <!-- Settings sub title -->
+    <style name="SettingSubTitleText">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">38dp</item>
+        <item name="android:padding">8dp</item>
+        <item name="android:textSize">@dimen/textSizeM</item>
+        <item name="android:background">@color/colorSettingsSubTitleBG</item>
+        <item name="android:textColor">@color/colorSettingsSubTitle</item>
+        <item name="android:gravity">bottom</item>
+    </style>
+    <!-- Settings item title -->
+    <style name="SettingItemText">
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:textSize">@dimen/textSizeM</item>
+        <item name="android:textColor">@color/colorContentsText</item>
+    </style>
+    <!-- Settings caption title -->
+    <style name="SettingCaptionText">
+        <item name="android:paddingStart">16dp</item>
+        <item name="android:textSize">@dimen/textSizeS</item>
+        <item name="android:textColor">@color/colorGreenText</item>
+        <item name="android:maxLines">2</item>
+        <item name="android:ellipsize">end</item>
+    </style>
+    <!-- Settings separator -->
+    <style name="SettingSeparator">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:layout_marginTop">16dp</item>
+        <item name="android:background">@color/colorSettingsInfoBoarder</item>
+    </style>
+    <!-- Settings radio button title -->
+    <style name="SettingRadioBtnText">
+        <item name="android:paddingEnd">16dp</item>
+        <item name="android:textSize">@dimen/textSizeMS</item>
+        <item name="android:textColor">@color/colorLabel</item>
+    </style>
+    <!-- setting button （何故かButtonにすると枠線の色が変わらないので、TextViewをボタンにしている）-->
+    <style name="SettingButton">
+        <item name="android:textSize">@dimen/textSizeMS</item>
+        <item name="android:gravity">center</item>
+        <item name="android:layout_marginEnd">16dp</item>
+        <item name="android:layout_marginTop">8dp</item>
+        <item name="android:background">@drawable/btn_bg</item>
+    </style>
+
+    <!-- Top menu Alert (change Neutral text color) -->
+    <style name="Widget.TopMenu.Button.ButtonBar.AlertDialog.Neutral" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">@color/colorSystemRed</item>
+    </style>
+    <style name="Widget.TopMenu.Button.ButtonBar.AlertDialog.Positive" parent="Widget.AppCompat.Button.ButtonBar.AlertDialog">
+        <item name="android:textColor">@color/colorAccent</item>
+    </style>
+    <style name="ThemeOverlay.TopMenu.Dialog.Alert" parent="ThemeOverlay.AppCompat.Dialog.Alert">
+        <item name="buttonBarNeutralButtonStyle">@style/Widget.TopMenu.Button.ButtonBar.AlertDialog.Neutral</item>
+        <item name="textColorAlertDialogListItem">@color/colorSystemGreen</item>
+        <item name="buttonBarPositiveButtonStyle">@style/Widget.TopMenu.Button.ButtonBar.AlertDialog.Positive</item>
+    </style>
+
+</resources>

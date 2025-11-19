@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- use Internet -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- use GPS -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <!-- Vibration -->
+    <uses-permission android:name="android.permission.VIBRATE"/>
+    <!-- バッテリー最適化の無効化（必要に応じて Serviceはこの設定で影響を受けない）
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+    -->
+    <!-- フォアグラウンドサービス -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- ストレージ権限の宣言（再インストール時に時前のメディアストアファイルにアクセスするため）
+    <uses-permission android:name="android.permission.READ_MEDIA_AUDIO"/>
+    -->
+    <!-- IDFA  （広告を入れるときに有効化）
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
+    -->
+
+    <application
+        android:name=".App"
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.RadioSnap"
+        tools:targetApi="31">
+
+        <!-- メイン画面 -->
+        <activity
+            android:name=".main.MainActivity"
+            android:screenOrientation="portrait"
+            android:exported="true"
+            tools:ignore="DiscouragedApi,LockedOrientationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- カードメンテナンス -->
+        <activity
+            android:name=".main.maintenance.MainMaintenanceActivity"
+            android:screenOrientation="portrait"
+            tools:ignore="DiscouragedApi,LockedOrientationActivity" />
+
+        <!-- プレイリスト -->
+        <activity
+            android:name=".playlist.PlaylistActivity"
+            android:screenOrientation="portrait"
+            tools:ignore="DiscouragedApi,LockedOrientationActivity" />
+
+        <!-- 番組リスト -->
+        <activity
+            android:name=".timetable.TimetableActivity"
+            android:screenOrientation="portrait"
+            tools:ignore="DiscouragedApi,LockedOrientationActivity" />
+
+        <!-- 設定 -->
+        <activity
+            android:name=".settings.SettingsActivity"
+            android:screenOrientation="portrait"
+            tools:ignore="DiscouragedApi,LockedOrientationActivity" />
+
+        <!-- ラジコ番組のダウンローダーサービス -->
+        <service
+            android:name=".main.downloader.AudioConversionService"
+            android:foregroundServiceType="mediaPlayback"
+            android:exported="false">
+        </service>
+
+        <!-- FileProvider設定（アプリの内部ストレージ内のファイルのURIを取得のため） -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+
+        <!-- メディアプレイヤー -->
+        <service
+            android:name=".playlist.player.MediaPlayerService"
+            android:foregroundServiceType="mediaPlayback"
+            android:exported="false">
+        </service>
+        <receiver
+            android:name="androidx.media.session.MediaButtonReceiver"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="android.intent.action.MEDIA_BUTTON" />
+            </intent-filter>
+        </receiver>
+    </application>
+
+</manifest>
